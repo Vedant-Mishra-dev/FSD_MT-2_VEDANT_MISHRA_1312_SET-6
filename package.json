@@ -1,0 +1,22 @@
+{
+  "name": "blog-embedded-comments",
+  "version": "1.0.0",
+  "description": "FSD Practical Set 6 - Blog API with Embedded Comments and Likes using Node.js, Express, MongoDB Atlas, and Mongoose",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "mongoose",
+    "mongodb-atlas",
+    "blog-api",
+    "embedded-comments"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
